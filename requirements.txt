@@ -1,0 +1,5 @@
+# ctx-budget has zero required dependencies.
+# All functionality uses Python stdlib only.
+
+# Optional: for accurate token counting (otherwise uses char-based fallback)
+# tiktoken>=0.5.0
